@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+    <style>
+        body{
+            background-color: #000000;
+            color: #f1e2cfd3;
+        }
+        img {
+            opacity: 0.5;
+            width: 100%;
+            height: auto;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #f9f8f8;
+            text-align: center;
+        }
+        .imagetext {
+            font-family:'Courier New', Courier, monospace;
+            position: absolute;
+            top: 40%;
+            left: 32%;
+            color: white;
+            text-align: center;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding-left: 100px;
+            padding-right: 100px;
+            background-color: #f2eae325;
+        }
+    </style>
+</head>
+
+<body>
+
+    <hr>
+
+    <!-- Navigation bar -->
+    <nav >
+        <a style="color:white;" href="#home">Home</a> |
+        <a style="color:white;" href="#about">About</a> |
+        <a style="color:white;" href="#schedule">Schedule</a> |
+        <a style="color:white;" href="#register">Register</a>
+    </nav>
+<br> 
+<hr>
+    <!-- Header -->
+    <header id="home" align="center">
+
+        <div class="image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzEUVvqQVEryp2QpU2-j09yHY3QYFFBrqfTrnJRxSwMA&s=10"
+             alt="College Event"
+             width="650"
+             height="300">
+             <div Style="font-size: xx-large;" class="imagetext">College Event <br> <br>
+                <div style="font-size: xx-large;" class="subtitle">Inter-Club Competition</div>
+             </div>
+        </div>
+        <p style="background-color: #f9f8f82d;" id="about">
+            Welcome to our College Event!
+            Join us and participate in exciting activities.
+        </p>
+
+    </header>
+
+    <hr>
+    
+    <h3 style="background-color: #f9f8f82d;" id="schedule">Event Schedule</h3>
+
+    <ul type="circle">
+        <li>Registration</li>
+        <li>Team Formation</li>
+        <li>Club Activities</li>
+        <li>Prize Distribution</li>
+    </ul>
+    <br>
+    <table width="100%" border="1" cellpadding="8" cellspacing="0">
+
+        <tr>
+            <th>Time</th>
+            <th>Event</th>
+            <th>Venue</th>
+        </tr>
+
+        <tr>
+            <td>9:00 AM</td>
+            <td>Registration</td>
+            <td>Multipurpose Hall</td>
+        </tr>
+
+        <tr>
+            <td>10:00 AM</td>
+            <td>Team Formation</td>
+            <td>Multipurpose Hall</td>
+        </tr>
+
+        <tr>
+            <td>11:00 AM</td>
+            <td>Club Activities</td>
+            <td>Open Stage</td>
+        </tr>
+
+        <tr>
+            <td>2:00 PM</td>
+            <td>Prize Distribution</td>
+            <td>Multipurpose Hall</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- Registration Section -->
+    <h3 style="background-color: #f9f8f82d;" id="register">Register Here</h3>
+
+    <form>
+
+        <table border="1" cellpadding="10" cellspacing="0">
+
+            <tbody>
+
+                <tr>
+                    <td>Name:</td>
+                    <td>
+                        <input type="text"
+                               name="name"
+                               placeholder="Enter your name"
+                               size="30"
+                               required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Email:</td>
+                    <td>
+                        <input type="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               size="30"
+                               required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Phone Number:</td>
+                    <td>
+                        <input type="tel"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               size="30"
+                               required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Course:</td>
+                    <td>
+                        <input type="text"
+                               name="course"
+                               placeholder="Enter your course"
+                               size="30"
+                               required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>College Name:</td>
+                    <td>
+                        <input type="text"
+                               name="college"
+                               placeholder="Enter your college name"
+                               size="30"
+                               required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Feedback:</td>
+                    <td>
+                        <textarea
+                            placeholder="Enter your valuable feedback"
+                            name="feedback"
+                            cols="28"
+                            rows="4"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Register Now">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </form>
+
+    <hr>
+    <footer align="center">
+        <p>Freshers event registration</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+
+</html>
